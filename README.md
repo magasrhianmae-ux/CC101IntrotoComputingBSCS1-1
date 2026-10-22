@@ -1,1 +1,1 @@
-# CC101IntrotoComputingBSCS1-1
+# CC101Introduction-to-ComputingBSCS1-1
